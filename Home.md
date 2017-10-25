@@ -4,14 +4,13 @@ End Goal :
 ---
 ### Front-End
 Angular (4.x)
-Node.js
-Express.js
 React
 
 ---
 ### Back-end
 Spring Framework
-OAuth
+Node.js
+Express.js
 
 ---
 ### DevOps
@@ -24,4 +23,5 @@ Other
 * Algorithms
 * Markdown
 * Gradle
+* OAuth
 
