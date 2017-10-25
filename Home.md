@@ -1,4 +1,5 @@
-End Goal : 
+End Goal : Create a fully functional web application? 
+* Look for a cloud space where we can put our application. (Firebase ?)
 
 # What we want to learn.
 ---
@@ -24,4 +25,5 @@ Other
 * Markdown
 * Gradle
 * OAuth
+* Cloud (PCF, GCP...)
 
