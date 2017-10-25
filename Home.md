@@ -1,19 +1,27 @@
-Hello Eric / Gerrard!
+End Goal : 
 
-What we want to learn.
-
+# What we want to learn.
 ---
-Front-End
+### Front-End
 Angular (4.x)
 Node.js
 Express.js
 React
 
 ---
-Back-end
+### Back-end
 Spring Framework
+OAuth
+
+---
+### DevOps
+* Jenkins with Pipeline
+* SonarQube
+* 
 
 ---
 Other
 * Algorithms
 * Markdown
+* Gradle
+
